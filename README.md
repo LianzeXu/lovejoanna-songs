@@ -1,58 +1,21 @@
-# LoveJoanna 曲谱库 🎀🎹
+# lovejoanna-songs
 
-给 [LoveJoanna](https://github.com/LianzeXu) 儿童钢琴陪练 App 用的开放曲谱库。
-App 启动时会从下面的地址在线加载曲谱，离线或加载失败时回退到 App 内置曲库。
+LoveJoanna 儿童钢琴陪练 App 的开放曲谱库。App 通过 raw URL 加载 `songs.json`（catalog v2，文件夹层级 + 双手原曲复音数据）。
 
-**曲谱地址（raw）：**
+## 曲库内容
+- **车尔尼599**（Czerny Op.599）：100 首
+- **车尔尼849**（Czerny Op.849）：28 首（No.28/29 待补）
+- **布格缪勒**（Burgmüller Op.100）：21 首（No.20/22/24/25 待补）
+- **儿歌**：5 首公版儿歌
 
-```
-https://raw.githubusercontent.com/LianzeXu/lovejoanna-songs/main/songs.json
-```
+每首原曲为双手复音 JSON（`events`：onset/duration/notes[midi,hand]），由公版 MusicXML / MIDI / ABC / chart 谱转换。
 
-## 文件格式
+## 来源与许可（署名）
+曲谱均为公版作品（Czerny 1791–1857，Burgmüller 1806–1874）。符号谱来源：
 
-`songs.json` 是一个 JSON 对象：
+- **inq-OS/pianor**（MIT 仓库，逐曲 CC0-1.0）：车尔尼599 主体、布格缪勒 1–18 的 chart JSON。底本为 IMSLP #856415（CC0 Dorico 排版）经 OMR + 人工校对。
+- **kimyir111/PPP**（逐曲声明 CC0 / public domain）：车尔尼599 部分、车尔尼849（Neru Hayashi 排版，via PDMX）、布格缪勒 19/21/23 的 MusicXML。
+- **PDMX / Zenodo record 15571083**（数据集 CC-BY-4.0，逐曲 cc-zero）：车尔尼849 底本。署名：Neru Hayashi typeset, PDMX (https://zenodo.org/records/15571083), CC-BY-4.0。
+- **Mutopia Project**（公版，底本 Collection Litolff）：布格缪勒参考来源。
 
-```json
-{
-  "version": 1,
-  "songs": [
-    {
-      "id": "twinkle",
-      "title": "小星星",
-      "subtitle": "莫扎特主题 · 入门",
-      "difficulty": 1,
-      "notes": [
-        { "midi": 60, "beats": 1 },
-        { "midi": 67, "beats": 2 }
-      ]
-    }
-  ]
-}
-```
-
-字段说明：
-
-| 字段 | 含义 |
-|---|---|
-| `id` | 唯一英文标识，不要重复 |
-| `title` | 曲名（显示给孩子） |
-| `subtitle` | 副标题/来源说明 |
-| `difficulty` | 难度 1~3（显示几颗星） |
-| `notes` | 按演奏顺序排列的音 |
-| `notes[].midi` | MIDI 音高编号，中央 C = 60，每半音 +1 |
-| `notes[].beats` | 时值（拍），1 = 四分音符，2 = 二分，0.5 = 八分 |
-
-常用音高对照：C4=60 D4=62 E4=64 F4=65 G4=67 A4=69 B4=71 C5=72。
-
-## 怎么加一首新曲子
-
-1. 编辑 `songs.json`，在 `songs` 数组里追加一个对象（照着上面的格式）。
-2. 提交并推送到 `main` 分支。
-3. App 里点曲库页右上角的刷新按钮 ⟳ 即可看到新曲子（raw 缓存可能有几分钟延迟）。
-
-> 请只上传公版（public domain）旋律或你自己创作的曲子，避免版权纠纷。
-
-## 许可
-
-本库中的旋律均为公版儿歌/古典主题的简易单音改编，以 CC0 1.0 释放到公共领域，可自由使用。
+转换工具与 App 代码见 LoveJoanna 工程。曲谱数据按上述许可自由再分发，保留本署名。
