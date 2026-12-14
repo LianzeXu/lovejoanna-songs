@@ -1,625 +1,3534 @@
 {
-  "version": 1,
-  "songs": [
+ "version": 2,
+ "folders": [
+  {
+   "id": "czerny599",
+   "name": "车尔尼599",
+   "pieces": [
     {
-      "id": "twinkle",
-      "title": "小星星",
-      "subtitle": "莫扎特主题 · 入门",
-      "difficulty": 1,
-      "notes": [
+     "id": "cz599-47",
+     "title": "车尔尼599 第47首",
+     "subtitle": "Czerny Op.599 No.47",
+     "difficulty": 3,
+     "tempo": 100,
+     "beatsPerBar": 3,
+     "events": [
+      {
+       "onset": 0.0,
+       "duration": 1.5,
+       "notes": [
         {
-          "midi": 60,
-          "beats": 1
+         "midi": 72,
+         "hand": 0
         },
         {
-          "midi": 60,
-          "beats": 1
-        },
-        {
-          "midi": 67,
-          "beats": 1
-        },
-        {
-          "midi": 67,
-          "beats": 1
-        },
-        {
-          "midi": 69,
-          "beats": 1
-        },
-        {
-          "midi": 69,
-          "beats": 1
-        },
-        {
-          "midi": 67,
-          "beats": 2
-        },
-        {
-          "midi": 65,
-          "beats": 1
-        },
-        {
-          "midi": 65,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 62,
-          "beats": 1
-        },
-        {
-          "midi": 62,
-          "beats": 1
-        },
-        {
-          "midi": 60,
-          "beats": 2
-        },
-        {
-          "midi": 67,
-          "beats": 1
-        },
-        {
-          "midi": 67,
-          "beats": 1
-        },
-        {
-          "midi": 65,
-          "beats": 1
-        },
-        {
-          "midi": 65,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 62,
-          "beats": 2
-        },
-        {
-          "midi": 67,
-          "beats": 1
-        },
-        {
-          "midi": 67,
-          "beats": 1
-        },
-        {
-          "midi": 65,
-          "beats": 1
-        },
-        {
-          "midi": 65,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 62,
-          "beats": 2
-        },
-        {
-          "midi": 60,
-          "beats": 1
-        },
-        {
-          "midi": 60,
-          "beats": 1
-        },
-        {
-          "midi": 67,
-          "beats": 1
-        },
-        {
-          "midi": 67,
-          "beats": 1
-        },
-        {
-          "midi": 69,
-          "beats": 1
-        },
-        {
-          "midi": 69,
-          "beats": 1
-        },
-        {
-          "midi": 67,
-          "beats": 2
-        },
-        {
-          "midi": 65,
-          "beats": 1
-        },
-        {
-          "midi": 65,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 62,
-          "beats": 1
-        },
-        {
-          "midi": 62,
-          "beats": 1
-        },
-        {
-          "midi": 60,
-          "beats": 2
+         "midi": 53,
+         "hand": 1
         }
-      ]
-    },
-    {
-      "id": "mary",
-      "title": "玛丽有只小羊羔",
-      "subtitle": "美国儿歌 · 入门",
-      "difficulty": 1,
-      "notes": [
+       ]
+      },
+      {
+       "onset": 1.0,
+       "duration": 1.0,
+       "notes": [
         {
-          "midi": 64,
-          "beats": 1
+         "midi": 57,
+         "hand": 1
         },
         {
-          "midi": 62,
-          "beats": 1
-        },
-        {
-          "midi": 60,
-          "beats": 1
-        },
-        {
-          "midi": 62,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 2
-        },
-        {
-          "midi": 62,
-          "beats": 1
-        },
-        {
-          "midi": 62,
-          "beats": 1
-        },
-        {
-          "midi": 62,
-          "beats": 2
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 67,
-          "beats": 1
-        },
-        {
-          "midi": 67,
-          "beats": 2
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 62,
-          "beats": 1
-        },
-        {
-          "midi": 60,
-          "beats": 1
-        },
-        {
-          "midi": 62,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 62,
-          "beats": 1
-        },
-        {
-          "midi": 62,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 62,
-          "beats": 1
-        },
-        {
-          "midi": 60,
-          "beats": 4
+         "midi": 60,
+         "hand": 1
         }
-      ]
-    },
-    {
-      "id": "london",
-      "title": "伦敦桥",
-      "subtitle": "英国童谣 · 入门",
-      "difficulty": 1,
-      "notes": [
+       ]
+      },
+      {
+       "onset": 1.5,
+       "duration": 0.5,
+       "notes": [
         {
-          "midi": 67,
-          "beats": 1
-        },
-        {
-          "midi": 69,
-          "beats": 1
-        },
-        {
-          "midi": 67,
-          "beats": 1
-        },
-        {
-          "midi": 65,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 65,
-          "beats": 1
-        },
-        {
-          "midi": 67,
-          "beats": 2
-        },
-        {
-          "midi": 62,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 65,
-          "beats": 2
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 65,
-          "beats": 1
-        },
-        {
-          "midi": 67,
-          "beats": 2
-        },
-        {
-          "midi": 67,
-          "beats": 1
-        },
-        {
-          "midi": 69,
-          "beats": 1
-        },
-        {
-          "midi": 67,
-          "beats": 1
-        },
-        {
-          "midi": 65,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 65,
-          "beats": 1
-        },
-        {
-          "midi": 67,
-          "beats": 2
-        },
-        {
-          "midi": 62,
-          "beats": 2
-        },
-        {
-          "midi": 67,
-          "beats": 2
-        },
-        {
-          "midi": 60,
-          "beats": 4
+         "midi": 77,
+         "hand": 0
         }
-      ]
-    },
-    {
-      "id": "ode",
-      "title": "欢乐颂",
-      "subtitle": "贝多芬 · 进阶",
-      "difficulty": 2,
-      "notes": [
+       ]
+      },
+      {
+       "onset": 2.0,
+       "duration": 1.0,
+       "notes": [
         {
-          "midi": 64,
-          "beats": 1
+         "midi": 81,
+         "hand": 0
         },
         {
-          "midi": 64,
-          "beats": 1
+         "midi": 57,
+         "hand": 1
         },
         {
-          "midi": 65,
-          "beats": 1
-        },
-        {
-          "midi": 67,
-          "beats": 1
-        },
-        {
-          "midi": 67,
-          "beats": 1
-        },
-        {
-          "midi": 65,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 62,
-          "beats": 1
-        },
-        {
-          "midi": 60,
-          "beats": 1
-        },
-        {
-          "midi": 60,
-          "beats": 1
-        },
-        {
-          "midi": 62,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 1.5
-        },
-        {
-          "midi": 62,
-          "beats": 0.5
-        },
-        {
-          "midi": 62,
-          "beats": 2
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 65,
-          "beats": 1
-        },
-        {
-          "midi": 67,
-          "beats": 1
-        },
-        {
-          "midi": 67,
-          "beats": 1
-        },
-        {
-          "midi": 65,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 62,
-          "beats": 1
-        },
-        {
-          "midi": 60,
-          "beats": 1
-        },
-        {
-          "midi": 60,
-          "beats": 1
-        },
-        {
-          "midi": 62,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 62,
-          "beats": 1.5
-        },
-        {
-          "midi": 60,
-          "beats": 0.5
-        },
-        {
-          "midi": 60,
-          "beats": 2
+         "midi": 60,
+         "hand": 1
         }
-      ]
-    },
-    {
-      "id": "bee",
-      "title": "小蜜蜂",
-      "subtitle": "德国民歌 · 简易版",
-      "difficulty": 2,
-      "notes": [
+       ]
+      },
+      {
+       "onset": 2.5,
+       "duration": 0.5,
+       "notes": [
         {
-          "midi": 67,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 2
-        },
-        {
-          "midi": 65,
-          "beats": 1
-        },
-        {
-          "midi": 62,
-          "beats": 1
-        },
-        {
-          "midi": 62,
-          "beats": 2
-        },
-        {
-          "midi": 60,
-          "beats": 1
-        },
-        {
-          "midi": 62,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 65,
-          "beats": 1
-        },
-        {
-          "midi": 67,
-          "beats": 1
-        },
-        {
-          "midi": 67,
-          "beats": 1
-        },
-        {
-          "midi": 67,
-          "beats": 2
-        },
-        {
-          "midi": 67,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 2
-        },
-        {
-          "midi": 65,
-          "beats": 1
-        },
-        {
-          "midi": 62,
-          "beats": 1
-        },
-        {
-          "midi": 62,
-          "beats": 2
-        },
-        {
-          "midi": 60,
-          "beats": 1
-        },
-        {
-          "midi": 64,
-          "beats": 1
-        },
-        {
-          "midi": 67,
-          "beats": 1
-        },
-        {
-          "midi": 67,
-          "beats": 1
-        },
-        {
-          "midi": 60,
-          "beats": 4
+         "midi": 77,
+         "hand": 0
         }
-      ]
+       ]
+      },
+      {
+       "onset": 3.0,
+       "duration": 1.5,
+       "notes": [
+        {
+         "midi": 72,
+         "hand": 0
+        },
+        {
+         "midi": 53,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 4.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 4.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 69,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 5.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 65,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 5.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 74,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 6.0,
+       "duration": 1.5,
+       "notes": [
+        {
+         "midi": 72,
+         "hand": 0
+        },
+        {
+         "midi": 52,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 7.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 55,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 7.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 70,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 8.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 67,
+         "hand": 0
+        },
+        {
+         "midi": 55,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 8.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 74,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 9.0,
+       "duration": 2.0,
+       "notes": [
+        {
+         "midi": 72,
+         "hand": 0
+        },
+        {
+         "midi": 53,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 10.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 11.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 69,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 12.0,
+       "duration": 1.5,
+       "notes": [
+        {
+         "midi": 72,
+         "hand": 0
+        },
+        {
+         "midi": 53,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 13.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 13.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 77,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 14.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 81,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 14.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 77,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 15.0,
+       "duration": 1.5,
+       "notes": [
+        {
+         "midi": 76,
+         "hand": 0
+        },
+        {
+         "midi": 55,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 16.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 16.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 79,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 17.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 88,
+         "hand": 0
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 17.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 84,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 18.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 83,
+         "hand": 0
+        },
+        {
+         "midi": 55,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 18.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 89,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 19.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 86,
+         "hand": 0
+        },
+        {
+         "midi": 62,
+         "hand": 1
+        },
+        {
+         "midi": 65,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 19.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 83,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 20.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 79,
+         "hand": 0
+        },
+        {
+         "midi": 62,
+         "hand": 1
+        },
+        {
+         "midi": 65,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 20.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 83,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 21.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 84,
+         "hand": 0
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 22.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 23.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 24.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 72,
+         "hand": 0
+        },
+        {
+         "midi": 52,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 24.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 82,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 25.0,
+       "duration": 1.5,
+       "notes": [
+        {
+         "midi": 79,
+         "hand": 0
+        },
+        {
+         "midi": 55,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 26.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 55,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 26.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 72,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 27.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 72,
+         "hand": 0
+        },
+        {
+         "midi": 53,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 27.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 81,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 28.0,
+       "duration": 1.5,
+       "notes": [
+        {
+         "midi": 77,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 29.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 29.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 72,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 30.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 72,
+         "hand": 0
+        },
+        {
+         "midi": 48,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 30.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 76,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 31.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 79,
+         "hand": 0
+        },
+        {
+         "midi": 52,
+         "hand": 1
+        },
+        {
+         "midi": 55,
+         "hand": 1
+        },
+        {
+         "midi": 58,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 31.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 82,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 32.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 86,
+         "hand": 0
+        },
+        {
+         "midi": 52,
+         "hand": 1
+        },
+        {
+         "midi": 55,
+         "hand": 1
+        },
+        {
+         "midi": 58,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 32.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 84,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 33.0,
+       "duration": 2.0,
+       "notes": [
+        {
+         "midi": 84,
+         "hand": 0
+        },
+        {
+         "midi": 53,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 34.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 35.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 81,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 36.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 72,
+         "hand": 0
+        },
+        {
+         "midi": 52,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 36.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 82,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 37.0,
+       "duration": 1.5,
+       "notes": [
+        {
+         "midi": 79,
+         "hand": 0
+        },
+        {
+         "midi": 55,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 38.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 55,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 38.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 72,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 39.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 72,
+         "hand": 0
+        },
+        {
+         "midi": 53,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 39.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 81,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 40.0,
+       "duration": 1.5,
+       "notes": [
+        {
+         "midi": 77,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 41.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 41.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 84,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 42.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 84,
+         "hand": 0
+        },
+        {
+         "midi": 48,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 42.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 82,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 43.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 79,
+         "hand": 0
+        },
+        {
+         "midi": 55,
+         "hand": 1
+        },
+        {
+         "midi": 58,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 43.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 76,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 44.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 72,
+         "hand": 0
+        },
+        {
+         "midi": 55,
+         "hand": 1
+        },
+        {
+         "midi": 58,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 44.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 76,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 45.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 77,
+         "hand": 0
+        },
+        {
+         "midi": 53,
+         "hand": 1
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 46.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 53,
+         "hand": 1
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 47.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 53,
+         "hand": 1
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        }
+       ]
+      }
+     ]
     }
-  ]
+   ]
+  },
+  {
+   "id": "czerny849",
+   "name": "车尔尼849",
+   "pieces": []
+  },
+  {
+   "id": "burgmuller",
+   "name": "布格缪勒",
+   "pieces": [
+    {
+     "id": "burg-arabesque",
+     "title": "阿拉伯风格",
+     "subtitle": "布格缪勒 Op.100 No.2",
+     "difficulty": 4,
+     "tempo": 132,
+     "beatsPerBar": 4,
+     "events": [
+      {
+       "onset": 4.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 5.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 6.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 7.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 8.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 69,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 8.25,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 71,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 8.5,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 72,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 8.75,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 71,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 9.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 69,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 10.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 69,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 10.25,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 71,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 10.5,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 72,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 10.75,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 74,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 11.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 76,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 12.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 74,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 62,
+         "hand": 1
+        },
+        {
+         "midi": 65,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 12.25,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 76,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 12.5,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 77,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 12.75,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 79,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 13.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 81,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 62,
+         "hand": 1
+        },
+        {
+         "midi": 65,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 14.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 81,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 14.25,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 83,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 14.5,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 84,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 14.75,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 86,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 15.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 88,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 16.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 55,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 16.5,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 76,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 17.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 76,
+         "hand": 0
+        },
+        {
+         "midi": 55,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 17.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 77,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 18.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 74,
+         "hand": 0
+        },
+        {
+         "midi": 55,
+         "hand": 1
+        },
+        {
+         "midi": 59,
+         "hand": 1
+        },
+        {
+         "midi": 65,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 19.0,
+       "duration": 1.5,
+       "notes": [
+        {
+         "midi": 74,
+         "hand": 0
+        },
+        {
+         "midi": 55,
+         "hand": 1
+        },
+        {
+         "midi": 59,
+         "hand": 1
+        },
+        {
+         "midi": 65,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 20.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 55,
+         "hand": 1
+        },
+        {
+         "midi": 59,
+         "hand": 1
+        },
+        {
+         "midi": 65,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 20.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 79,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 21.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 74,
+         "hand": 0
+        },
+        {
+         "midi": 55,
+         "hand": 1
+        },
+        {
+         "midi": 59,
+         "hand": 1
+        },
+        {
+         "midi": 65,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 21.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 76,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 22.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 72,
+         "hand": 0
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 23.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 76,
+         "hand": 0
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 24.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 69,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 24.25,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 71,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 24.5,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 72,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 24.75,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 71,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 25.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 69,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 26.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 69,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 26.25,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 71,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 26.5,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 72,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 26.75,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 74,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 27.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 76,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 28.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 74,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 62,
+         "hand": 1
+        },
+        {
+         "midi": 65,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 28.25,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 76,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 28.5,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 77,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 28.75,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 79,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 29.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 81,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 62,
+         "hand": 1
+        },
+        {
+         "midi": 65,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 30.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 81,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 30.25,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 83,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 30.5,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 84,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 30.75,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 86,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 31.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 88,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 32.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 55,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 32.5,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 76,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 33.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 76,
+         "hand": 0
+        },
+        {
+         "midi": 55,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 33.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 77,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 34.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 74,
+         "hand": 0
+        },
+        {
+         "midi": 55,
+         "hand": 1
+        },
+        {
+         "midi": 59,
+         "hand": 1
+        },
+        {
+         "midi": 65,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 35.0,
+       "duration": 1.5,
+       "notes": [
+        {
+         "midi": 74,
+         "hand": 0
+        },
+        {
+         "midi": 55,
+         "hand": 1
+        },
+        {
+         "midi": 59,
+         "hand": 1
+        },
+        {
+         "midi": 65,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 36.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 55,
+         "hand": 1
+        },
+        {
+         "midi": 59,
+         "hand": 1
+        },
+        {
+         "midi": 65,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 36.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 79,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 37.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 74,
+         "hand": 0
+        },
+        {
+         "midi": 55,
+         "hand": 1
+        },
+        {
+         "midi": 59,
+         "hand": 1
+        },
+        {
+         "midi": 65,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 37.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 76,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 38.0,
+       "duration": 1.5,
+       "notes": [
+        {
+         "midi": 72,
+         "hand": 0
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 39.0,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 84,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 40.0,
+       "duration": 1.5,
+       "notes": [
+        {
+         "midi": 76,
+         "hand": 0
+        },
+        {
+         "midi": 56,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 40.25,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 57,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 40.5,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 59,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 40.75,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 57,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 41.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 56,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 41.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 71,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 42.0,
+       "duration": 1.5,
+       "notes": [
+        {
+         "midi": 72,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 42.25,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 59,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 42.5,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 60,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 42.75,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 62,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 43.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 43.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 69,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 44.0,
+       "duration": 1.5,
+       "notes": [
+        {
+         "midi": 76,
+         "hand": 0
+        },
+        {
+         "midi": 56,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 44.25,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 57,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 44.5,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 59,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 44.75,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 57,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 45.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 56,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 45.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 71,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 46.0,
+       "duration": 1.5,
+       "notes": [
+        {
+         "midi": 72,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 46.25,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 59,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 46.5,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 60,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 46.75,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 62,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 47.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 47.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 69,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 48.0,
+       "duration": 1.5,
+       "notes": [
+        {
+         "midi": 81,
+         "hand": 0
+        },
+        {
+         "midi": 61,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 48.25,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 62,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 48.5,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 48.75,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 62,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 49.0,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 61,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 49.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 76,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 50.0,
+       "duration": 1.5,
+       "notes": [
+        {
+         "midi": 77,
+         "hand": 0
+        },
+        {
+         "midi": 62,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 50.25,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 50.5,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 65,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 50.75,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 67,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 51.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 69,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 51.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 76,
+         "hand": 0
+        },
+        {
+         "midi": 67,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 52.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 74,
+         "hand": 0
+        },
+        {
+         "midi": 65,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 52.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 72,
+         "hand": 0
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 53.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 71,
+         "hand": 0
+        },
+        {
+         "midi": 62,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 53.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 69,
+         "hand": 0
+        },
+        {
+         "midi": 63,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 54.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 68,
+         "hand": 0
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 54.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 62,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 55.0,
+       "duration": 1.0,
+       "notes": [
+        {
+         "midi": 76,
+         "hand": 0
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 55.5,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 59,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 56.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 69,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 56.25,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 71,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 56.5,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 72,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 56.75,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 71,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 57.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 69,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 58.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 69,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 58.25,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 71,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 58.5,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 72,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 58.75,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 74,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 59.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 76,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 60.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 74,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 62,
+         "hand": 1
+        },
+        {
+         "midi": 65,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 60.25,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 76,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 60.5,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 77,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 60.75,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 79,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 61.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 81,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 62,
+         "hand": 1
+        },
+        {
+         "midi": 65,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 62.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 81,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      },
+      {
+       "onset": 62.25,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 83,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 62.5,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 84,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 62.75,
+       "duration": 0.25,
+       "notes": [
+        {
+         "midi": 86,
+         "hand": 0
+        }
+       ]
+      },
+      {
+       "onset": 63.0,
+       "duration": 0.5,
+       "notes": [
+        {
+         "midi": 88,
+         "hand": 0
+        },
+        {
+         "midi": 57,
+         "hand": 1
+        },
+        {
+         "midi": 60,
+         "hand": 1
+        },
+        {
+         "midi": 64,
+         "hand": 1
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nursery",
+   "name": "儿歌",
+   "songs": [
+    {
+     "id": "twinkle",
+     "title": "小星星",
+     "subtitle": "莫扎特主题 · 入门",
+     "difficulty": 1,
+     "notes": [
+      {
+       "midi": 60,
+       "beats": 1
+      },
+      {
+       "midi": 60,
+       "beats": 1
+      },
+      {
+       "midi": 67,
+       "beats": 1
+      },
+      {
+       "midi": 67,
+       "beats": 1
+      },
+      {
+       "midi": 69,
+       "beats": 1
+      },
+      {
+       "midi": 69,
+       "beats": 1
+      },
+      {
+       "midi": 67,
+       "beats": 2
+      },
+      {
+       "midi": 65,
+       "beats": 1
+      },
+      {
+       "midi": 65,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 62,
+       "beats": 1
+      },
+      {
+       "midi": 62,
+       "beats": 1
+      },
+      {
+       "midi": 60,
+       "beats": 2
+      },
+      {
+       "midi": 67,
+       "beats": 1
+      },
+      {
+       "midi": 67,
+       "beats": 1
+      },
+      {
+       "midi": 65,
+       "beats": 1
+      },
+      {
+       "midi": 65,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 62,
+       "beats": 2
+      },
+      {
+       "midi": 67,
+       "beats": 1
+      },
+      {
+       "midi": 67,
+       "beats": 1
+      },
+      {
+       "midi": 65,
+       "beats": 1
+      },
+      {
+       "midi": 65,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 62,
+       "beats": 2
+      },
+      {
+       "midi": 60,
+       "beats": 1
+      },
+      {
+       "midi": 60,
+       "beats": 1
+      },
+      {
+       "midi": 67,
+       "beats": 1
+      },
+      {
+       "midi": 67,
+       "beats": 1
+      },
+      {
+       "midi": 69,
+       "beats": 1
+      },
+      {
+       "midi": 69,
+       "beats": 1
+      },
+      {
+       "midi": 67,
+       "beats": 2
+      },
+      {
+       "midi": 65,
+       "beats": 1
+      },
+      {
+       "midi": 65,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 62,
+       "beats": 1
+      },
+      {
+       "midi": 62,
+       "beats": 1
+      },
+      {
+       "midi": 60,
+       "beats": 2
+      }
+     ]
+    },
+    {
+     "id": "mary",
+     "title": "玛丽有只小羊羔",
+     "subtitle": "美国儿歌 · 入门",
+     "difficulty": 1,
+     "notes": [
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 62,
+       "beats": 1
+      },
+      {
+       "midi": 60,
+       "beats": 1
+      },
+      {
+       "midi": 62,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 2
+      },
+      {
+       "midi": 62,
+       "beats": 1
+      },
+      {
+       "midi": 62,
+       "beats": 1
+      },
+      {
+       "midi": 62,
+       "beats": 2
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 67,
+       "beats": 1
+      },
+      {
+       "midi": 67,
+       "beats": 2
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 62,
+       "beats": 1
+      },
+      {
+       "midi": 60,
+       "beats": 1
+      },
+      {
+       "midi": 62,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 62,
+       "beats": 1
+      },
+      {
+       "midi": 62,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 62,
+       "beats": 1
+      },
+      {
+       "midi": 60,
+       "beats": 4
+      }
+     ]
+    },
+    {
+     "id": "london",
+     "title": "伦敦桥",
+     "subtitle": "英国童谣 · 入门",
+     "difficulty": 1,
+     "notes": [
+      {
+       "midi": 67,
+       "beats": 1
+      },
+      {
+       "midi": 69,
+       "beats": 1
+      },
+      {
+       "midi": 67,
+       "beats": 1
+      },
+      {
+       "midi": 65,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 65,
+       "beats": 1
+      },
+      {
+       "midi": 67,
+       "beats": 2
+      },
+      {
+       "midi": 62,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 65,
+       "beats": 2
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 65,
+       "beats": 1
+      },
+      {
+       "midi": 67,
+       "beats": 2
+      },
+      {
+       "midi": 67,
+       "beats": 1
+      },
+      {
+       "midi": 69,
+       "beats": 1
+      },
+      {
+       "midi": 67,
+       "beats": 1
+      },
+      {
+       "midi": 65,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 65,
+       "beats": 1
+      },
+      {
+       "midi": 67,
+       "beats": 2
+      },
+      {
+       "midi": 62,
+       "beats": 2
+      },
+      {
+       "midi": 67,
+       "beats": 2
+      },
+      {
+       "midi": 60,
+       "beats": 4
+      }
+     ]
+    },
+    {
+     "id": "ode",
+     "title": "欢乐颂",
+     "subtitle": "贝多芬 · 进阶",
+     "difficulty": 2,
+     "notes": [
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 65,
+       "beats": 1
+      },
+      {
+       "midi": 67,
+       "beats": 1
+      },
+      {
+       "midi": 67,
+       "beats": 1
+      },
+      {
+       "midi": 65,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 62,
+       "beats": 1
+      },
+      {
+       "midi": 60,
+       "beats": 1
+      },
+      {
+       "midi": 60,
+       "beats": 1
+      },
+      {
+       "midi": 62,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 1.5
+      },
+      {
+       "midi": 62,
+       "beats": 0.5
+      },
+      {
+       "midi": 62,
+       "beats": 2
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 65,
+       "beats": 1
+      },
+      {
+       "midi": 67,
+       "beats": 1
+      },
+      {
+       "midi": 67,
+       "beats": 1
+      },
+      {
+       "midi": 65,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 62,
+       "beats": 1
+      },
+      {
+       "midi": 60,
+       "beats": 1
+      },
+      {
+       "midi": 60,
+       "beats": 1
+      },
+      {
+       "midi": 62,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 62,
+       "beats": 1.5
+      },
+      {
+       "midi": 60,
+       "beats": 0.5
+      },
+      {
+       "midi": 60,
+       "beats": 2
+      }
+     ]
+    },
+    {
+     "id": "bee",
+     "title": "小蜜蜂",
+     "subtitle": "德国民歌 · 简易版",
+     "difficulty": 2,
+     "notes": [
+      {
+       "midi": 67,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 2
+      },
+      {
+       "midi": 65,
+       "beats": 1
+      },
+      {
+       "midi": 62,
+       "beats": 1
+      },
+      {
+       "midi": 62,
+       "beats": 2
+      },
+      {
+       "midi": 60,
+       "beats": 1
+      },
+      {
+       "midi": 62,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 65,
+       "beats": 1
+      },
+      {
+       "midi": 67,
+       "beats": 1
+      },
+      {
+       "midi": 67,
+       "beats": 1
+      },
+      {
+       "midi": 67,
+       "beats": 2
+      },
+      {
+       "midi": 67,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 2
+      },
+      {
+       "midi": 65,
+       "beats": 1
+      },
+      {
+       "midi": 62,
+       "beats": 1
+      },
+      {
+       "midi": 62,
+       "beats": 2
+      },
+      {
+       "midi": 60,
+       "beats": 1
+      },
+      {
+       "midi": 64,
+       "beats": 1
+      },
+      {
+       "midi": 67,
+       "beats": 1
+      },
+      {
+       "midi": 67,
+       "beats": 1
+      },
+      {
+       "midi": 60,
+       "beats": 4
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
