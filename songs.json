@@ -1,0 +1,625 @@
+{
+  "version": 1,
+  "songs": [
+    {
+      "id": "twinkle",
+      "title": "小星星",
+      "subtitle": "莫扎特主题 · 入门",
+      "difficulty": 1,
+      "notes": [
+        {
+          "midi": 60,
+          "beats": 1
+        },
+        {
+          "midi": 60,
+          "beats": 1
+        },
+        {
+          "midi": 67,
+          "beats": 1
+        },
+        {
+          "midi": 67,
+          "beats": 1
+        },
+        {
+          "midi": 69,
+          "beats": 1
+        },
+        {
+          "midi": 69,
+          "beats": 1
+        },
+        {
+          "midi": 67,
+          "beats": 2
+        },
+        {
+          "midi": 65,
+          "beats": 1
+        },
+        {
+          "midi": 65,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 62,
+          "beats": 1
+        },
+        {
+          "midi": 62,
+          "beats": 1
+        },
+        {
+          "midi": 60,
+          "beats": 2
+        },
+        {
+          "midi": 67,
+          "beats": 1
+        },
+        {
+          "midi": 67,
+          "beats": 1
+        },
+        {
+          "midi": 65,
+          "beats": 1
+        },
+        {
+          "midi": 65,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 62,
+          "beats": 2
+        },
+        {
+          "midi": 67,
+          "beats": 1
+        },
+        {
+          "midi": 67,
+          "beats": 1
+        },
+        {
+          "midi": 65,
+          "beats": 1
+        },
+        {
+          "midi": 65,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 62,
+          "beats": 2
+        },
+        {
+          "midi": 60,
+          "beats": 1
+        },
+        {
+          "midi": 60,
+          "beats": 1
+        },
+        {
+          "midi": 67,
+          "beats": 1
+        },
+        {
+          "midi": 67,
+          "beats": 1
+        },
+        {
+          "midi": 69,
+          "beats": 1
+        },
+        {
+          "midi": 69,
+          "beats": 1
+        },
+        {
+          "midi": 67,
+          "beats": 2
+        },
+        {
+          "midi": 65,
+          "beats": 1
+        },
+        {
+          "midi": 65,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 62,
+          "beats": 1
+        },
+        {
+          "midi": 62,
+          "beats": 1
+        },
+        {
+          "midi": 60,
+          "beats": 2
+        }
+      ]
+    },
+    {
+      "id": "mary",
+      "title": "玛丽有只小羊羔",
+      "subtitle": "美国儿歌 · 入门",
+      "difficulty": 1,
+      "notes": [
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 62,
+          "beats": 1
+        },
+        {
+          "midi": 60,
+          "beats": 1
+        },
+        {
+          "midi": 62,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 2
+        },
+        {
+          "midi": 62,
+          "beats": 1
+        },
+        {
+          "midi": 62,
+          "beats": 1
+        },
+        {
+          "midi": 62,
+          "beats": 2
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 67,
+          "beats": 1
+        },
+        {
+          "midi": 67,
+          "beats": 2
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 62,
+          "beats": 1
+        },
+        {
+          "midi": 60,
+          "beats": 1
+        },
+        {
+          "midi": 62,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 62,
+          "beats": 1
+        },
+        {
+          "midi": 62,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 62,
+          "beats": 1
+        },
+        {
+          "midi": 60,
+          "beats": 4
+        }
+      ]
+    },
+    {
+      "id": "london",
+      "title": "伦敦桥",
+      "subtitle": "英国童谣 · 入门",
+      "difficulty": 1,
+      "notes": [
+        {
+          "midi": 67,
+          "beats": 1
+        },
+        {
+          "midi": 69,
+          "beats": 1
+        },
+        {
+          "midi": 67,
+          "beats": 1
+        },
+        {
+          "midi": 65,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 65,
+          "beats": 1
+        },
+        {
+          "midi": 67,
+          "beats": 2
+        },
+        {
+          "midi": 62,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 65,
+          "beats": 2
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 65,
+          "beats": 1
+        },
+        {
+          "midi": 67,
+          "beats": 2
+        },
+        {
+          "midi": 67,
+          "beats": 1
+        },
+        {
+          "midi": 69,
+          "beats": 1
+        },
+        {
+          "midi": 67,
+          "beats": 1
+        },
+        {
+          "midi": 65,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 65,
+          "beats": 1
+        },
+        {
+          "midi": 67,
+          "beats": 2
+        },
+        {
+          "midi": 62,
+          "beats": 2
+        },
+        {
+          "midi": 67,
+          "beats": 2
+        },
+        {
+          "midi": 60,
+          "beats": 4
+        }
+      ]
+    },
+    {
+      "id": "ode",
+      "title": "欢乐颂",
+      "subtitle": "贝多芬 · 进阶",
+      "difficulty": 2,
+      "notes": [
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 65,
+          "beats": 1
+        },
+        {
+          "midi": 67,
+          "beats": 1
+        },
+        {
+          "midi": 67,
+          "beats": 1
+        },
+        {
+          "midi": 65,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 62,
+          "beats": 1
+        },
+        {
+          "midi": 60,
+          "beats": 1
+        },
+        {
+          "midi": 60,
+          "beats": 1
+        },
+        {
+          "midi": 62,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 1.5
+        },
+        {
+          "midi": 62,
+          "beats": 0.5
+        },
+        {
+          "midi": 62,
+          "beats": 2
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 65,
+          "beats": 1
+        },
+        {
+          "midi": 67,
+          "beats": 1
+        },
+        {
+          "midi": 67,
+          "beats": 1
+        },
+        {
+          "midi": 65,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 62,
+          "beats": 1
+        },
+        {
+          "midi": 60,
+          "beats": 1
+        },
+        {
+          "midi": 60,
+          "beats": 1
+        },
+        {
+          "midi": 62,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 62,
+          "beats": 1.5
+        },
+        {
+          "midi": 60,
+          "beats": 0.5
+        },
+        {
+          "midi": 60,
+          "beats": 2
+        }
+      ]
+    },
+    {
+      "id": "bee",
+      "title": "小蜜蜂",
+      "subtitle": "德国民歌 · 简易版",
+      "difficulty": 2,
+      "notes": [
+        {
+          "midi": 67,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 2
+        },
+        {
+          "midi": 65,
+          "beats": 1
+        },
+        {
+          "midi": 62,
+          "beats": 1
+        },
+        {
+          "midi": 62,
+          "beats": 2
+        },
+        {
+          "midi": 60,
+          "beats": 1
+        },
+        {
+          "midi": 62,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 65,
+          "beats": 1
+        },
+        {
+          "midi": 67,
+          "beats": 1
+        },
+        {
+          "midi": 67,
+          "beats": 1
+        },
+        {
+          "midi": 67,
+          "beats": 2
+        },
+        {
+          "midi": 67,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 2
+        },
+        {
+          "midi": 65,
+          "beats": 1
+        },
+        {
+          "midi": 62,
+          "beats": 1
+        },
+        {
+          "midi": 62,
+          "beats": 2
+        },
+        {
+          "midi": 60,
+          "beats": 1
+        },
+        {
+          "midi": 64,
+          "beats": 1
+        },
+        {
+          "midi": 67,
+          "beats": 1
+        },
+        {
+          "midi": 67,
+          "beats": 1
+        },
+        {
+          "midi": 60,
+          "beats": 4
+        }
+      ]
+    }
+  ]
+}
